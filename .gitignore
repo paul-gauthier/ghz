@@ -1,0 +1,6 @@
+out/
+.venv/
+__pycache__/
+# Large files: they come from jobs.zip (see the README).
+data/jobs
+jobs.zip

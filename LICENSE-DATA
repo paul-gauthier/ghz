@@ -1,0 +1,20 @@
+The data in this repository and in its release archive are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+The license covers the author's files under data/: the job index
+(jobs.json) and, in each job folder that comes from jobs.zip, the job
+record (job.json), the compiled circuits (circuits.qpy.gz) and the raw
+shots (shots.npz). It also covers the values under expected/. The code is
+licensed separately, under the Apache License, Version 2.0 (see LICENSE).
+
+The vendor.json file of each job and data/device.json hold calibration
+values and gate lengths that IBM Quantum reported for ibm_phoenix. They
+are included, with credit to IBM Quantum, so that the analysis can be
+reproduced. The author claims no rights in those reported values, and the
+license above does not extend to them.
+
+You may share and adapt the licensed data for any purpose, provided that
+you give appropriate credit, link to the license, and say whether you made
+changes.
+
+The full text of the license: https://creativecommons.org/licenses/by/4.0/legalcode

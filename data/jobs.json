@@ -1,0 +1,56 @@
+[
+ {
+  "job_id": "dc1a8rls2omc738ac29g",
+  "created_utc": "20261122T081430Z",
+  "day": 1,
+  "role": "phase"
+ },
+ {
+  "job_id": "dc1aaiuq4uuc73a3m8h0",
+  "created_utc": "20261122T081719Z",
+  "day": 1,
+  "role": "state"
+ },
+ {
+  "job_id": "dc1aeals2omc738ac8j0",
+  "created_utc": "20261122T082537Z",
+  "day": 1,
+  "role": "size"
+ },
+ {
+  "job_id": "dc203beq4uuc73a4h0k0",
+  "created_utc": "20261123T090437Z",
+  "day": 2,
+  "role": "phase"
+ },
+ {
+  "job_id": "dc207glhdvas73blduv0",
+  "created_utc": "20261123T091238Z",
+  "day": 2,
+  "role": "state"
+ },
+ {
+  "job_id": "dceqebdorb1c738u933g",
+  "created_utc": "20261212T195727Z",
+  "day": 3,
+  "role": "phase"
+ },
+ {
+  "job_id": "dceqjodorb1c738u98k0",
+  "created_utc": "20261212T200837Z",
+  "day": 3,
+  "role": "state"
+ },
+ {
+  "job_id": "dceqjqfamn1s73arvfj0",
+  "created_utc": "20261212T200839Z",
+  "day": 3,
+  "role": "state"
+ },
+ {
+  "job_id": "dceqjslorb1c738u98p0",
+  "created_utc": "20261212T200844Z",
+  "day": 3,
+  "role": "state"
+ }
+]

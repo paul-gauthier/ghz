@@ -1,0 +1,22 @@
+[project]
+name = "ghz"
+version = "1.0.0"
+description = "Data and analysis code for GHZ experiments on ibm_phoenix"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "matplotlib>=3.11",
+    "numpy>=2.3",
+    "pypdfium2>=5.15.2",
+    "qiskit>=2.6",
+    "scipy>=1.18",
+    "stim>=1.16.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ghz"]
