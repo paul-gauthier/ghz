@@ -69,7 +69,8 @@ rotations from the phase calibrations. The comparison points from other papers a
 
 If you use the code or data, please cite the Zenodo archive,
 [doi:10.5281/zenodo.25504461](https://doi.org/10.5281/zenodo.25504461), and the paper,
-"Superconducting GHZ states beyond 100 qubits without post-selection."
+"Superconducting GHZ states beyond 100 qubits without post-selection,"
+[arXiv:2612.37127](https://arxiv.org/abs/2612.37127).
 
 ## License
 

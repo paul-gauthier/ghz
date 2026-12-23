@@ -9,3 +9,16 @@ authors:
 version: 1.0.0
 doi: 10.5281/zenodo.25504461
 repository-code: https://github.com/paul-gauthier/ghz
+references:
+  - type: article
+    title: Superconducting GHZ states beyond 100 qubits without post-selection
+    authors:
+      - family-names: Gauthier
+        given-names: Paul
+        orcid: https://orcid.org/0009-0009-5034-5860
+    year: 2026
+    url: https://arxiv.org/abs/2612.37127
+    identifiers:
+      - type: other
+        value: arXiv:2612.37127
+        description: The arXiv preprint
